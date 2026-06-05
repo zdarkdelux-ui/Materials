@@ -1,0 +1,6 @@
+{
+  "name": "E-Commerce Chatbot Sandbox",
+  "description": "An interactive e-commerce store simulator and admin dashboard for a customizable AI chatbot widget with conversation memory, dynamic FAQs, and interactive product recommendation capabilities.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
